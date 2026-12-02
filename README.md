@@ -6,7 +6,7 @@
 - María Paula Padilla
 - Luna Hernández
 - Duvan Rodríguez
-- Valentina (colaboradora)
+
 
 ## Descripción
 
