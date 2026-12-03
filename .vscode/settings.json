@@ -1,0 +1,3 @@
+{
+  "github.copilot.chat.commitMessageGeneration.instructions": "Do not include any co-author metadata or Co-authored-by lines in generated commit messages. Never attribute a commit to Copilot or GitHub Copilot."
+}
