@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: airea-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: python -m pip install -r requirements.txt
+    startCommand: python run.py --production
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.14.10"
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: SUPABASE_DATABASE_URL
+        sync: false
+      - key: AIREA_JWT_SECRET
+        generateValue: true
+      - key: AIREA_PUBLIC_ORIGINS
+        value: https://airea-jeffry-duarte.netlify.app
